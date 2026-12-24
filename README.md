@@ -1,3 +1,5 @@
+<img src="logo.png" alt="Logo Rayonix" width="128">
+
 # Rayonix
 
 Logiciel de caisse et de gestion pour supérettes et épiceries : caisse, stock, dates de
